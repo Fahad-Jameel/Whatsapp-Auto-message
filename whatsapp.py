@@ -1,8 +1,8 @@
 import pyautogui as pt
 import time
-import pytesseract
 
-
+import utils.transport
+import utils.session
 limit = input("Enter limit : ")
 message =input("Enter message : ")
 i=0
